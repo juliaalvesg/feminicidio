@@ -1,0 +1,67 @@
+INTERPRETACAO DAS REGRAS DA ARVORE DE DECISAO
+============================================================
+
+ESTATISTICAS DAS FOLHAS:
+  Total de folhas: 68
+  Folhas de alto risco (>= 50%): 5
+  Folhas de baixo risco (< 50%): 63
+
+TOP 5 FOLHAS COM MAIOR CONCENTRACAO DE ALTO RISCO:
+  No 5: 100.0% alto risco | 1 casos | 1 alto / 0 baixo
+  No 8: 100.0% alto risco | 1 casos | 1 alto / 0 baixo
+  No 48: 100.0% alto risco | 1 casos | 1 alto / 0 baixo
+  No 20: 100.0% alto risco | 1 casos | 1 alto / 0 baixo
+  No 44: 100.0% alto risco | 1 casos | 1 alto / 0 baixo
+
+TOP 5 FOLHAS COM MAIOR CONCENTRACAO DE BAIXO RISCO:
+  No 92: 0.0% alto risco | 1 casos | 0 alto / 0 baixo
+  No 37: 0.0% alto risco | 1 casos | 0 alto / 0 baixo
+  No 9: 0.0% alto risco | 1 casos | 0 alto / 0 baixo
+  No 11: 0.0% alto risco | 1 casos | 0 alto / 0 baixo
+  No 12: 0.0% alto risco | 1 casos | 0 alto / 0 baixo
+
+
+REGRAS COMPLETAS (profundidade 3):
+|--- Consequência psicológica por ato sexual forçado_Não <= 0.50
+|   |--- Violência sexual na vida: toque/beijo/manipulação_Não <= 0.50
+|   |   |--- Ofensa/humilhação em público (12 meses)_Não <= 0.50
+|   |   |   |--- Local da agressão física_Não <= 0.50
+|   |   |   |   |--- truncated branch of depth 4
+|   |   |   |--- Local da agressão física_Não >  0.50
+|   |   |   |   |--- truncated branch of depth 4
+|   |   |--- Ofensa/humilhação em público (12 meses)_Não >  0.50
+|   |   |   |--- Gritos/xingamentos (12 meses)_Sim <= 0.50
+|   |   |   |   |--- truncated branch of depth 3
+|   |   |   |--- Gritos/xingamentos (12 meses)_Sim >  0.50
+|   |   |   |   |--- truncated branch of depth 3
+|   |--- Violência sexual na vida: toque/beijo/manipulação_Não >  0.50
+|   |   |--- Frequência da agressão física_Não <= 0.50
+|   |   |   |--- Destruiu algo seu (12 meses)_Não <= 0.50
+|   |   |   |   |--- truncated branch of depth 4
+|   |   |   |--- Destruiu algo seu (12 meses)_Não >  0.50
+|   |   |   |   |--- truncated branch of depth 4
+|   |   |--- Frequência da agressão física_Não >  0.50
+|   |   |   |--- Destruiu algo seu (12 meses)_Não <= 0.50
+|   |   |   |   |--- truncated branch of depth 4
+|   |   |   |--- Destruiu algo seu (12 meses)_Não >  0.50
+|   |   |   |   |--- truncated branch of depth 4
+|--- Consequência psicológica por ato sexual forçado_Não >  0.50
+|   |--- Violência sexual na vida: toque/beijo/manipulação_Não <= 0.50
+|   |   |--- Idade <= 0.10
+|   |   |   |--- class: 0
+|   |   |--- Idade >  0.10
+|   |   |   |--- Cor ou raça_Parda <= 0.50
+|   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- Cor ou raça_Parda >  0.50
+|   |   |   |   |--- truncated branch of depth 3
+|   |--- Violência sexual na vida: toque/beijo/manipulação_Não >  0.50
+|   |   |--- Consequência física por ato sexual forçado_Não <= 0.50
+|   |   |   |--- Ofensa/humilhação em público (12 meses)_Não <= 0.50
+|   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- Ofensa/humilhação em público (12 meses)_Não >  0.50
+|   |   |   |   |--- truncated branch of depth 2
+|   |   |--- Consequência física por ato sexual forçado_Não >  0.50
+|   |   |   |--- Gritos/xingamentos (12 meses)_Sim <= 0.50
+|   |   |   |   |--- truncated branch of depth 4
+|   |   |   |--- Gritos/xingamentos (12 meses)_Sim >  0.50
+|   |   |   |   |--- truncated branch of depth 4
