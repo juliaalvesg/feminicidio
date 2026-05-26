@@ -1,0 +1,130 @@
+Fator,Importancia
+Consequência psicológica por ato sexual forçado_Não,0.2583229016878806
+Violência sexual na vida: toque/beijo/manipulação_Não,0.1798761230255982
+Frequência da agressão física_Não,0.12702931900668452
+Destruiu algo seu (12 meses)_Não,0.07795185401364481
+Ameaças/redes sociais (12 meses)_Não,0.05320158736461627
+Ofensa/humilhação em público (12 meses)_Sim,0.0430652177210812
+Ofensa/humilhação em público (12 meses)_Não,0.034583874861520494
+Autor da violência psicológica_Não,0.02828778350747607
+Idade,0.025758248594318234
+Consequência física por ato sexual forçado_Não,0.02499195598407374
+Agressão física: empurrão/segurar/jogar objeto_Sim,0.023782766268101496
+Local da violência psicológica_Não,0.015643013921184896
+Local da violência psicológica_Trabalho,0.015145364747715396
+Gritos/xingamentos (12 meses)_Sim,0.014704328719680651
+Agressão física: tapa/bofetada_Sim,0.012790002932704537
+Frequência da violência psicológica_Muitas vezes,0.012325349620600532
+Agressão física: empurrão/segurar/jogar objeto_Não,0.010240108289702309
+Deixou de realizar atividades por causa da violência sexual_Não,0.010177196190151214
+Cor ou raça_Parda,0.005960917262128229
+Gritos/xingamentos (12 meses)_Não,0.004502109786409935
+Frequência da agressão física_Uma vez,0.0038601921782359947
+Frequência da violência psicológica_Algumas vezes,0.003804966975689883
+Autor da violência sexual_Não,0.003055661194434359
+Local da violência psicológica_Residência,0.0027544300101457154
+Local da agressão física_Não,0.002523372637863963
+Cor ou raça_Branca,0.0015364152564513844
+Violência sexual (12 meses): ameaça/forçar ato sexual_Não,0.0015217917411016945
+Buscou atendimento de saúde_Não,0.0014714493302691457
+Frequência da violência psicológica_Uma vez,0.00059516207618658
+Frequência da agressão física_Algumas vezes,0.0005365350943480483
+Autor da agressão física_Pai/mãe/padrasto/madrasta,0.0
+Autor da agressão física_Outro parente,0.0
+Autor da agressão física_Patrão/chefe,0.0
+Autor da agressão física_Outro,0.0
+Autor da agressão física_Filho(a)/enteado(a),0.0
+Autor da agressão física_Não,0.0
+Autor da agressão física_Namorado(a)/ex,0.0
+Consequência psicológica por ato sexual forçado_Sim,0.0
+Autor da agressão física_Irmão(ã),0.0
+Autor da agressão física_Ex-cônjuge/companheiro(a),0.0
+Autor da agressão física_Empregado(a),0.0
+Autor da agressão física_Cônjuge/companheiro(a),0.0
+Autor da agressão física_Amigo/colega/vizinho,0.0
+Frequência da agressão física_Muitas vezes,0.0
+Agressão física: soco/chute/puxão de cabelo_Sim,0.0
+Agressão física: soco/chute/puxão de cabelo_Não,0.0
+Autor da agressão física_Pessoa desconhecida,0.0
+Autor da violência sexual_Policial,0.0
+Autor da agressão física_Policial,0.0
+Autor da violência sexual_Amigo/colega/vizinho,0.0
+Autor da violência sexual_Patrão/chefe,0.0
+Autor da violência sexual_Pai/mãe/padrasto/madrasta,0.0
+Autor da violência sexual_Outro parente,0.0
+Autor da violência sexual_Outro,0.0
+Autor da violência sexual_Namorado(a)/ex,0.0
+Autor da violência sexual_Irmão(ã),0.0
+Autor da violência sexual_Filho(a)/enteado(a),0.0
+Autor da violência sexual_Ex-cônjuge/companheiro(a),0.0
+Autor da violência sexual_Empregado(a),0.0
+Autor da violência sexual_Cônjuge/companheiro(a),0.0
+Violência sexual na vida: toque/beijo/manipulação_Sim,0.0
+Local da agressão física_Bar/restaurante,0.0
+Violência sexual (12 meses): ameaça/forçar ato sexual_Sim,0.0
+Violência sexual (12 meses): toque/beijo/manipulação_Sim,0.0
+Violência sexual (12 meses): toque/beijo/manipulação_Não,0.0
+Local da agressão física_Via pública,0.0
+Local da agressão física_Trabalho,0.0
+Local da agressão física_Residência,0.0
+Local da agressão física_Outro,0.0
+Deixou de realizar atividades por causa da violência sexual_Sim,0.0
+Autor da violência sexual_Pessoa desconhecida,0.0
+Consequência física por ato sexual forçado_Sim,0.0
+Local da agressão física_Estudo,0.0
+Local da violência psicológica_Internet/Redes sociais,0.0
+Agressão física: tapa/bofetada_Não,0.0
+Unidade da Federação_Paraná,0.0
+Unidade da Federação_Sergipe,0.0
+Unidade da Federação_Santa Catarina,0.0
+Unidade da Federação_Roraima,0.0
+Unidade da Federação_Rondônia,0.0
+Unidade da Federação_Rio de Janeiro,0.0
+Unidade da Federação_Rio Grande do Sul,0.0
+Unidade da Federação_Rio Grande do Norte,0.0
+Unidade da Federação_Piauí,0.0
+Unidade da Federação_Pernambuco,0.0
+Unidade da Federação_Pará,0.0
+Unidade da Federação_Paraíba,0.0
+Unidade da Federação_Minas Gerais,0.0
+Unidade da Federação_Tocantins,0.0
+Unidade da Federação_Mato Grosso do Sul,0.0
+Unidade da Federação_Mato Grosso,0.0
+Unidade da Federação_Maranhão,0.0
+Unidade da Federação_Goiás,0.0
+Unidade da Federação_Espírito Santo,0.0
+Unidade da Federação_Distrito Federal,0.0
+Unidade da Federação_Ceará,0.0
+Unidade da Federação_Bahia,0.0
+Unidade da Federação_Amazonas,0.0
+Unidade da Federação_Amapá,0.0
+Unidade da Federação_Alagoas,0.0
+Unidade da Federação_São Paulo,0.0
+Área_Rural,0.0
+Local da violência psicológica_Via pública,0.0
+Autor da violência psicológica_Irmão(ã),0.0
+Local da violência psicológica_Outro,0.0
+Unidade da Federação_Acre,0.0
+Local da violência psicológica_Estudo,0.0
+Local da violência psicológica_Bar/restaurante,0.0
+Autor da violência psicológica_Policial,0.0
+Autor da violência psicológica_Pessoa desconhecida,0.0
+Autor da violência psicológica_Patrão/chefe,0.0
+Autor da violência psicológica_Pai/mãe/padrasto/madrasta,0.0
+Autor da violência psicológica_Outro parente,0.0
+Autor da violência psicológica_Outro,0.0
+Autor da violência psicológica_Namorado(a)/ex,0.0
+Autor da violência psicológica_Filho(a)/enteado(a),0.0
+Área_Urbano,0.0
+Autor da violência psicológica_Ex-cônjuge/companheiro(a),0.0
+Autor da violência psicológica_Empregado(a),0.0
+Autor da violência psicológica_Cônjuge/companheiro(a),0.0
+Autor da violência psicológica_Amigo/colega/vizinho,0.0
+Frequência da violência psicológica_Não,0.0
+Destruiu algo seu (12 meses)_Sim,0.0
+Ameaças/redes sociais (12 meses)_Sim,0.0
+Cor ou raça_Preta,0.0
+Cor ou raça_Indígena,0.0
+Cor ou raça_Amarela,0.0
+Sexo_Feminino,0.0
+Buscou atendimento de saúde_Sim,0.0

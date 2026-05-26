@@ -1,0 +1,2 @@
+modelo,acuracia,precisao,recall,f1,roc_auc,cv_acuracia_media,cv_acuracia_std,max_depth,min_samples_leaf,criterion
+Árvore de Decisão (max_depth=7),0.746029932594539,0.7197178779515486,0.6419584245076586,0.6786178979326297,0.8045710535094013,0.7364358773646444,0.014784527785704002,7,30,gini

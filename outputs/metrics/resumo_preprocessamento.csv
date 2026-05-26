@@ -1,0 +1,9 @@
+Etapa,Registros,Colunas,Observação
+Base original,9753,36,Dados brutos PNS 2019
+Remoção de colunas (equipe),9753,30,Removidas 6 colunas com dados insuficientes
+Construção do target composto,9753,30,Alto risco: 3656 | Baixo risco: 5097
+Remoção das colunas do target (anti-leakage),9753,26,4 colunas removidas para evitar data leakage
+Tratamento Não Aplicável,9753,26,"40,627 valores substituídos por 'Não'"
+Encoding One-Hot,9753,130,25 variáveis categóricas → binárias
+Normalização MinMax,9753,130,"Idade normalizada para [0, 1]"
+Balanceamento SMOTE,10194,130,Balanceamento 50/50 aplicado no treino

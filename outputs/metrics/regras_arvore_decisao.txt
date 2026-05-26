@@ -1,0 +1,89 @@
+REGRAS DA ÁRVORE DE DECISÃO
+Projeto: Fatores de risco para feminicídio no Brasil
+Parâmetros: {'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 30}
+
+|--- Consequência psicológica por ato sexual forçado_Não <= 0.50
+|   |--- Violência sexual na vida: toque/beijo/manipulação_Não <= 0.50
+|   |   |--- Ofensa/humilhação em público (12 meses)_Não <= 0.50
+|   |   |   |--- Local da agressão física_Não <= 0.50
+|   |   |   |   |--- Deixou de realizar atividades por causa da violência sexual_Não <= 0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- Deixou de realizar atividades por causa da violência sexual_Não >  0.50
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |--- Local da agressão física_Não >  0.50
+|   |   |   |   |--- Frequência da violência psicológica_Algumas vezes <= 0.50
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |--- Frequência da violência psicológica_Algumas vezes >  0.50
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |--- Ofensa/humilhação em público (12 meses)_Não >  0.50
+|   |   |   |--- Gritos/xingamentos (12 meses)_Sim <= 0.50
+|   |   |   |   |--- Idade <= 0.19
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- Idade >  0.19
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- Gritos/xingamentos (12 meses)_Sim >  0.50
+|   |   |   |   |--- Idade <= 0.23
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |--- Idade >  0.23
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |--- Violência sexual na vida: toque/beijo/manipulação_Não >  0.50
+|   |   |--- Frequência da agressão física_Não <= 0.50
+|   |   |   |--- Destruiu algo seu (12 meses)_Não <= 0.50
+|   |   |   |   |--- Frequência da violência psicológica_Muitas vezes <= 0.50
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |--- Frequência da violência psicológica_Muitas vezes >  0.50
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- Destruiu algo seu (12 meses)_Não >  0.50
+|   |   |   |   |--- Agressão física: tapa/bofetada_Sim <= 0.50
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |--- Agressão física: tapa/bofetada_Sim >  0.50
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |--- Frequência da agressão física_Não >  0.50
+|   |   |   |--- Destruiu algo seu (12 meses)_Não <= 0.50
+|   |   |   |   |--- Gritos/xingamentos (12 meses)_Não <= 0.50
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |--- Gritos/xingamentos (12 meses)_Não >  0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- Destruiu algo seu (12 meses)_Não >  0.50
+|   |   |   |   |--- Local da violência psicológica_Trabalho <= 0.50
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |--- Local da violência psicológica_Trabalho >  0.50
+|   |   |   |   |   |--- truncated branch of depth 3
+|--- Consequência psicológica por ato sexual forçado_Não >  0.50
+|   |--- Violência sexual na vida: toque/beijo/manipulação_Não <= 0.50
+|   |   |--- Idade <= 0.10
+|   |   |   |--- class: 0
+|   |   |--- Idade >  0.10
+|   |   |   |--- Cor ou raça_Parda <= 0.50
+|   |   |   |   |--- Idade <= 0.33
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- Idade >  0.33
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- Cor ou raça_Parda >  0.50
+|   |   |   |   |--- Idade <= 0.38
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |--- Idade >  0.38
+|   |   |   |   |   |--- class: 1
+|   |--- Violência sexual na vida: toque/beijo/manipulação_Não >  0.50
+|   |   |--- Consequência física por ato sexual forçado_Não <= 0.50
+|   |   |   |--- Ofensa/humilhação em público (12 meses)_Não <= 0.50
+|   |   |   |   |--- Cor ou raça_Parda <= 0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- Cor ou raça_Parda >  0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- Ofensa/humilhação em público (12 meses)_Não >  0.50
+|   |   |   |   |--- Frequência da agressão física_Uma vez <= 0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- Frequência da agressão física_Uma vez >  0.50
+|   |   |   |   |   |--- class: 0
+|   |   |--- Consequência física por ato sexual forçado_Não >  0.50
+|   |   |   |--- Gritos/xingamentos (12 meses)_Sim <= 0.50
+|   |   |   |   |--- Ofensa/humilhação em público (12 meses)_Sim <= 0.50
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |--- Ofensa/humilhação em público (12 meses)_Sim >  0.50
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |--- Gritos/xingamentos (12 meses)_Sim >  0.50
+|   |   |   |   |--- Destruiu algo seu (12 meses)_Não <= 0.50
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |--- Destruiu algo seu (12 meses)_Não >  0.50
+|   |   |   |   |   |--- truncated branch of depth 3

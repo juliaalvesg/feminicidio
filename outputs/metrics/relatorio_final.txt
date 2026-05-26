@@ -1,0 +1,56 @@
+
+═══════════════════════════════════════════════════════════════
+RELATÓRIO FINAL — PROJETO FEMINICÍDIO BR
+Disciplina: Ciência de Dados — Dom Helder Centro Universitário
+═══════════════════════════════════════════════════════════════
+
+HIPÓTESE: Identificar quais fatores aumentam a probabilidade de feminicídio.
+
+BASE DE DADOS:
+  - PNS 2019 (Pesquisa Nacional de Saúde) — 8.753 registros
+  - Variável alvo: Agressão física com arma (faca/arma de fogo)
+  - Classe positiva (alto risco): 568 casos
+  - Balanceamento: SMOTE aplicado no conjunto de treino
+
+PRÉ-PROCESSAMENTO:
+  - Remoção de 6 colunas com dados insuficientes
+  - Tratamento de "Não aplicável" → "Não"
+  - Encoding One-Hot das variáveis categóricas
+  - Normalização MinMax da variável Idade
+  - SMOTE para balanceamento do conjunto de treino
+
+RESULTADOS DOS MODELOS:
+  ┌─────────────────────────────────┬──────────┬──────────┐
+  │ Métrica                         │ Árvore   │ KNN      │
+  ├─────────────────────────────────┼──────────┼──────────┤
+  │ Acurácia                        │ 0.7460   │ 0.8115   │
+  │ Precisão                        │ 0.7197   │ 0.7389   │
+  │ Recall                          │ 0.6420   │ 0.8485   │
+  │ F1-Score                        │ 0.6786   │ 0.7899   │
+  │ ROC-AUC                         │ 0.8046   │ 0.8876   │
+  │ Acurácia CV (10-fold)           │ 0.7364   │ 0.7105   │
+  └─────────────────────────────────┴──────────┴──────────┘
+
+TOP 10 FATORES DE RISCO (Árvore de Decisão):
+   1. Consequência psicológica por ato sexual forçado_Não          (0.2583)
+   2. Violência sexual na vida: toque/beijo/manipulação_Não        (0.1799)
+   3. Frequência da agressão física_Não                            (0.1270)
+   4. Destruiu algo seu (12 meses)_Não                             (0.0780)
+   5. Ameaças/redes sociais (12 meses)_Não                         (0.0532)
+   6. Ofensa/humilhação em público (12 meses)_Sim                  (0.0431)
+   7. Ofensa/humilhação em público (12 meses)_Não                  (0.0346)
+   8. Autor da violência psicológica_Não                           (0.0283)
+   9. Idade                                                        (0.0258)
+  10. Consequência física por ato sexual forçado_Não               (0.0250)
+
+CONCLUSÃO:
+  A Árvore de Decisão identificou os fatores acima como os mais
+  relevantes para classificar o risco de feminicídio.
+  O KNN (K=3) foi utilizado como validação, confirmando os
+  resultados com métricas similares.
+
+  Os dois modelos apresentaram concordância de 75.2% nas predições,
+  o que aumenta a confiabilidade dos fatores identificados.
+
+GRÁFICOS GERADOS: outputs/figures/
+MÉTRICAS:         outputs/metrics/
