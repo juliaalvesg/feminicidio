@@ -1,0 +1,21 @@
+RESUMO COMPLETO — VALIDAÇÃO ROBUSTA DO KNN
+======================================================================
+
+Data: 2026-05-29 20:11:54
+
+TEST 1 - SENSIBILIDADE À ESCOLHA DE K
+Melhor K: 3 com F1-Score CV: 0.7563
+
+TEST 3 - DESEMPENHO FINAL
+Acurácia: 0.8115
+F1-Score: 0.7899
+ROC-AUC: 0.8876
+
+TEST 4 - CONCORDÂNCIA COM ÁRVORE
+Concordância: 75.15%
+Cohen's Kappa: 0.4978
+
+TEST 5 - IMPACTO DO SMOTE
+F1 Com SMOTE: 0.7899
+F1 Sem SMOTE: 0.7495
+Melhoria: +0.0404

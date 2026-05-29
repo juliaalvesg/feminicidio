@@ -1,0 +1,15 @@
+RELATÓRIO DE QUALIDADE DO SMOTE
+======================================================================
+
+1. ESTATÍSTICAS BÁSICAS
+   Amostras Reais (Alto Risco): 3,656
+   Amostras Sintéticas: 1,441
+   Total após SMOTE: 5,097
+
+2. COESÃO DAS SINTÉTICAS
+   Corretamente posicionadas: 1,049 / 1,441 (72.8%)
+   Distância intra-reais: 16.7112
+   Distância intra-sintéticas: 12.4631
+
+3. CONCLUSÃO
+   ⚠ SMOTE DE QUALIDADE MODERADA
